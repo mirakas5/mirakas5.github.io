@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HBM 공장 키우기 개인정보처리방침</title>
+<style>
+:root{color-scheme:light dark}
+body{font:16px/1.7 system-ui,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;max-width:720px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:1.5rem;line-height:1.4}h2{font-size:1.15rem;margin-top:2em}
+table{border-collapse:collapse;width:100%;font-size:.94rem}th,td{border:1px solid #8886;padding:8px;text-align:left;vertical-align:top}
+.wrap{overflow-x:auto}hr{margin:48px 0;border:0;border-top:1px solid #8886}
+</style>
+</head>
+<body>
+<h1>HBM 공장 키우기 개인정보처리방침</h1>
+<p><a href="#en">English</a></p>
+<p>장민혜(이하 "개발자")는 모바일 게임 "HBM 공장 키우기"(앱 안의 이름 "HBM 공장")에서 개인정보를 다음과 같이 다룹니다. 시행일: 2026-12-17</p>
+
+<h2>1. 요약</h2>
+<ul>
+<li>이름, 이메일, 전화번호를 묻지 않습니다. 가입 화면이 없습니다.</li>
+<li>처음 실행하면 클라우드 저장과 랭킹을 위해 <strong>무작위 번호로 된 익명 계정이 자동으로 만들어집니다.</strong> 설정에서 클라우드를 끄거나 계정을 지울 수 있습니다.</li>
+<li>광고는 사용자가 버튼을 눌렀을 때만 나옵니다. <strong>처음 한 번 동의하기 전에는 광고를 불러오지 않고, 광고 부품이 정보를 보내지 않습니다.</strong> 광고는 Google이 제공합니다.</li>
+</ul>
+
+<h2>2. 처리하는 정보와 목적</h2>
+<div class="wrap"><table>
+<tr><th>정보</th><th>목적</th></tr>
+<tr><td>익명 계정 번호, 플레이어 번호(앱의 "지원 코드"), 앱이 만든 무작위 기기 표식</td><td>같은 사용자의 진행을 알아보고 기기를 연결하기 위해</td></tr>
+<tr><td>닉네임</td><td>랭킹에 표시하기 위해(다른 사용자에게 공개됩니다)</td></tr>
+<tr><td>게임 진행: 보유량, 설비, 연구, 업적, 누적 생산, 누른 횟수, 랭킹 점수</td><td>클라우드 저장과 랭킹</td></tr>
+<tr><td>플레이 기록: 접속 날짜, 연속 접속일, 오늘의 퀘스트와 진행도, 저장 시각, 자리를 비운 시간, 마지막 저장·점수 제출·닉네임 변경 시각. 부정 방지 기록: 점수 보류 횟수, 랭킹에서 가렸는지, 기기를 연결한 시각, 연결 코드를 틀린 횟수</td><td>저장과 복원, 부정한 점수 방지, 보관 기간 계산</td></tr>
+<tr><td>접속 IP 주소와 기기 종류(서버가 자동으로 기록)</td><td>로그인 유지와 서비스 보안</td></tr>
+<tr><td>광고: 광고 ID 등 기기 식별자, IP 주소(대략의 위치를 짐작할 수 있음), 광고를 보고 누른 기록, 앱 성능 정보</td><td>광고 제공, 성과 측정, 부정 클릭 방지. Google의 광고 부품이 수집합니다</td></tr>
+<tr><td>삭제 요청 이메일: 보낸 사람의 주소와 내용</td><td>요청 처리</td></tr>
+</table></div>
+<p>소리·진동·언어·알림 같은 앱 설정은 폰 안에만 저장합니다. 창고 알림은 폰 안에서 예약하며 서버로 보내는 정보가 없습니다.</p>
+
+<h2>3. 보관 기간과 삭제</h2>
+<ul>
+<li>마지막 접속 뒤 <strong>180일</strong>이 지난 계정의 서버 기록을 지웁니다.</li>
+<li>만든 날에만 접속한 계정, 게임 기록 없이 남은 빈 익명 계정은 30일이 지나면 지웁니다.</li>
+<li>이 앱이 만들지 않는 모양의 계정(이메일·전화번호가 붙은 계정 등)은 기다리지 않고 지웁니다.</li>
+<li>앱에서 계정을 삭제하면 클라우드 저장, 랭킹 점수, 닉네임, 익명 계정을 바로 지웁니다.</li>
+<li>삭제 요청 이메일은 처리를 마친 뒤 지웁니다.</li>
+<li>지우는 방법: 기간이 지났거나 삭제를 요청받은 기록을 데이터베이스에서 완전히 지웁니다. 따로 보관하는 사본(백업)은 없습니다. 다만 서버 회사(Supabase)가 자동으로 남기는 접속 기록(IP 주소 포함)은 그 회사의 보관 기간에 따릅니다.</li>
+<li>지운 정보는 되살릴 수 없습니다. 폰 안의 게임 진행은 남으며, 앱을 지우면 함께 지워집니다.</li>
+</ul>
+
+<h2>4. 정보를 처리하는 회사</h2>
+<div class="wrap"><table>
+<tr><th>회사</th><th>맡긴 일</th><th>처리하는 곳</th></tr>
+<tr><td>Supabase</td><td>서버와 데이터베이스 운영</td><td>서버는 대한민국 서울에 있습니다. 회사는 해외에 있어 운영을 위해 해외에서 접근할 수 있습니다</td></tr>
+<tr><td>Google(AdMob)</td><td>광고 제공</td><td>미국 등 Google의 시설이 있는 나라. <a href="https://policies.google.com/technologies/partner-sites">Google이 정보를 사용하는 방법</a></td></tr>
+</table></div>
+<h3>해외로 전달되는 정보</h3>
+<div class="wrap"><table>
+<tr><th>받는 곳</th><th>정보</th><th>때와 방법</th><th>목적과 보관</th><th>거부하는 방법</th></tr>
+<tr><td>Supabase<br><a href="https://supabase.com/privacy">문의처</a></td><td>2번 표의 계정, 닉네임, 게임 진행, 플레이 기록, IP 주소와 기기 종류</td><td>앱이 서버와 통신할 때, 암호화된 통신. 저장은 서울에서 합니다</td><td>서버 운영. 3번의 기간</td><td>설정에서 클라우드를 끄거나 계정을 삭제합니다. 클라우드 저장과 랭킹을 쓸 수 없습니다</td></tr>
+<tr><td>Google<br><a href="https://policies.google.com/privacy">문의처</a></td><td>2번 표의 광고 정보</td><td>광고에 동의한 뒤 광고를 불러오고 볼 때, 암호화된 통신</td><td>광고 제공과 부정 방지. Google의 정책에 따릅니다</td><td>광고에 동의하지 않거나 설정에서 동의를 거둡니다. 광고 보상만 받을 수 없습니다</td></tr>
+</table></div>
+<p>이 밖에는 법에 따른 경우가 아니면 다른 곳에 정보를 주지 않습니다. 정보를 팔지 않습니다.</p>
+
+<h2>5. 사용자의 권리와 방법</h2>
+<ul>
+<li><strong>계정 삭제:</strong> 앱의 설정 → 계정·데이터 삭제. 앱을 이미 지웠다면 <a href="delete-account.html">계정 삭제 안내</a>를 봐 주세요.</li>
+<li><strong>클라우드 끄기:</strong> 앱의 설정 → 클라우드 세이브. 끈 뒤에도 게임은 폰 안에서 계속됩니다.</li>
+<li><strong>맞춤 광고 거부:</strong> 폰의 설정 → Google → 광고에서 광고 ID를 지울 수 있습니다. 앱의 설정에서 광고 동의를 거둘 수도 있습니다.</li>
+<li><strong>열람, 정정, 처리 정지 등:</strong> 아래 이메일로 요청해 주세요.</li>
+</ul>
+
+<h2>6. 어린이</h2>
+<p>이 게임은 만 14세 미만을 대상으로 하지 않습니다. 만 14세 미만의 정보가 수집된 것을 알게 되면 지웁니다.</p>
+
+<h2>7. 안전 조치</h2>
+<p>앱과 서버 사이의 통신을 암호화하고, 사용자가 다른 사람의 저장 내용을 직접 읽을 수 없도록 서버 접근을 제한합니다.</p>
+
+<h2>8. 문의</h2>
+<p>개인정보 보호 담당: 장민혜<br>이메일: jamb5ng@gmail.com</p>
+<p>개인정보 침해에 관한 상담은 개인정보침해신고센터(<a href="https://privacy.kisa.or.kr">privacy.kisa.or.kr</a>, 국번 없이 118)에서도 받을 수 있습니다.</p>
+
+<h2>9. 변경</h2>
+<p>내용이 바뀌면 이 페이지에 바뀐 내용과 시행일을 적습니다.</p>
+<hr>
+<div lang="en" id="en">
+<h1>Privacy Policy for HBM 공장 키우기 (HBM Factory)</h1>
+<p>This policy explains how 장민혜 ("the developer") handles information in this mobile game. Effective date: 2026-12-17</p>
+<h2>Summary</h2>
+<ul>
+<li>We do not ask for your name, email or phone number. There is no sign-up screen.</li>
+<li>On first launch, <strong>an anonymous account with a random number is created automatically</strong> for cloud saves and rankings. You can turn the cloud off or delete the account in Settings.</li>
+<li>Ads play only when you press a button for them. <strong>Until you agree once, no ads are loaded and the ads component sends no information.</strong> Ads are provided by Google.</li>
+</ul>
+<h2>What is processed and why</h2>
+<div class="wrap"><table>
+<tr><th>Information</th><th>Purpose</th></tr>
+<tr><td>Anonymous account number, player number ("support code"), random device marker made by the app</td><td>To recognise your progress and link your devices</td></tr>
+<tr><td>Nickname</td><td>To show on the ranking. Other players can see it</td></tr>
+<tr><td>Game progress and ranking scores</td><td>Cloud saves and rankings</td></tr>
+<tr><td>Play records: dates of play, streaks, today's quests and their progress, times of saves, score submissions and nickname changes, time away. Anti-abuse records: number of held scores, whether you are hidden from the ranking, when devices were linked, failed link-code attempts</td><td>Saving and restoring, preventing false scores, applying retention periods</td></tr>
+<tr><td>IP address and device type (recorded automatically by the server)</td><td>Keeping you signed in and security</td></tr>
+<tr><td>Ads: device identifiers such as the advertising ID, IP address (which may suggest a rough location), ad interactions, app performance data</td><td>Providing and measuring ads and preventing invalid clicks. Collected by the Google ads component</td></tr>
+<tr><td>Deletion request emails: your address and message</td><td>Handling the request</td></tr>
+</table></div>
+<p>App settings stay on your phone. The warehouse notification is scheduled on the phone and sends nothing to a server.</p>
+<h2>Retention and deletion</h2>
+<ul>
+<li>Server records are deleted when <strong>180 days</strong> have passed since you last played online.</li>
+<li>Accounts used only on the day they were created, and empty anonymous accounts with no game record, are deleted after 30 days.</li>
+<li>Accounts of a kind this app does not create (for example with an email or phone number) are deleted without waiting.</li>
+<li>Deleting your account in the app immediately deletes the cloud save, ranking scores, nickname and anonymous account.</li>
+<li>Deletion request emails are deleted once handled.</li>
+<li>Records are erased from the database. We keep no separate copies (no backups). Access logs that the server company (Supabase) records automatically, including IP addresses, follow that company's retention period.</li>
+<li>Deleted records cannot be restored. Progress on your phone stays until you uninstall the app.</li>
+</ul>
+<h2>Companies that process information</h2>
+<ul>
+<li><strong>Supabase</strong> runs the server and database. The server is in Seoul, South Korea. The company is based abroad and may access it from abroad to operate the service.</li>
+<li><strong>Google (AdMob)</strong> provides ads, in the United States and other countries where it has facilities. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses information</a>.</li>
+</ul>
+<h3>Information transferred abroad</h3>
+<div class="wrap"><table>
+<tr><th>Recipient</th><th>Information</th><th>When and how</th><th>Purpose and retention</th><th>How to refuse</th></tr>
+<tr><td>Supabase<br><a href="https://supabase.com/privacy">Contact</a></td><td>The account, nickname, game progress, play records, IP address and device type listed above</td><td>When the app talks to the server, over encrypted connections. Data is stored in Seoul</td><td>Running the server. Kept for the periods above</td><td>Turn the cloud off in Settings or delete your account. Cloud saves and rankings will not be available</td></tr>
+<tr><td>Google<br><a href="https://policies.google.com/privacy">Contact</a></td><td>The ad information listed above</td><td>When ads load and play after you agree to them, over encrypted connections</td><td>Providing ads and preventing abuse. Under Google's policies</td><td>Do not agree to ads, or withdraw consent in Settings. Only ad rewards will not be available</td></tr>
+</table></div>
+<p>We share nothing else unless the law requires it, and we do not sell information.</p>
+<h2>Your choices</h2>
+<ul>
+<li><strong>Delete your account:</strong> Settings in the app. If you have uninstalled it, see <a href="delete-account.html#en">account deletion</a>.</li>
+<li><strong>Turn the cloud off:</strong> Settings in the app. The game continues on your phone.</li>
+<li><strong>Personalised ads:</strong> you can delete the advertising ID in your phone's Google settings. You can also withdraw your consent to ads in the app's Settings.</li>
+<li><strong>Access, correction or objection:</strong> email us.</li>
+</ul>
+<h2>Children</h2>
+<p>The game is not directed at children under 14. If we learn that we hold a child's information, we delete it.</p>
+<h2>Security</h2>
+<p>Traffic between the app and the server is encrypted, and players cannot read other players' saves directly.</p>
+<h2>Contact</h2>
+<p>장민혜, jamb5ng@gmail.com</p>
+<h2>Changes</h2>
+<p>Changes and their effective dates are posted on this page.</p>
+</div>
+</body>
+</html>
